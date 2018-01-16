@@ -10,12 +10,12 @@ socioeconomic status, interests, or lack thereof. In this effort, members are en
 at all times and to share any concerns or complaints that they may have about any aspect of the club
 with any member of the committee or the executive team.
 
-The intention of this document is to establish clear and acceptable behavior
-expectations for the members and associated partners of _Coffee n' Code UW_, to ensure an environment
+The intention of this document is to establish clear expectations and acceptable behavior from
+the members and associated partners of _Coffee n' Code UW_, to ensure an environment
 that is free from discrimination, harassment, abuse, and violence. It is not
-intended to restrict the rights of anyone but rather to ensure that all persons are
-treated with dignity and respect. The club deems that any individual intending to be
-associated with itself have given their consent to be bound by articles of this code of conduct.
+intended to restrict the rights of anyone; rather, to ensure that all persons are
+treated with dignity and respect. To this end, it is understood that any individual intending to be
+associated with _Coffee n' Code UW_ have given their consent to be bound by articles of this code of conduct.
 
 
 # Committee-Specific Provisions
