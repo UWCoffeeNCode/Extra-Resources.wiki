@@ -11,11 +11,13 @@ discrimination, harassment, abuse and violence for members, employees and
 visitors of the Club. The Club’s goal is an environment where everyone is treated
 with dignity and respect.
 
-_Coffee n' Code_ is fully committed to safeguarding and promoting the well-being
-of all its members, ensuring a positive and enjoyable experience for all. The club
-believes that it is important that members, coaches, administrators and parents
+_Coffee n' Code UW_ is fully committed to safeguarding and promoting the well-being
+of all its members, ensuring that each and every one is nurtured, encouraged, and empowered
+to pursue and develop their interest in technology and software development. The club
+believes that it is important that members, committee, administrators and any partners
 associated with the club should, at all times, show respect and understanding for
-the safety and welfare of others. Therefore, members are encouraged to be open
+the safety and welfare of others, regardless of age gender, sex, sexual orientation, religion, politics,
+socioeconomic status, interests, or lack thereof.  Therefore, members are encouraged to be open
 at all times and to share any concerns or complaints that they may have about any
 aspect of the club with NAME AND POSITION.
 
