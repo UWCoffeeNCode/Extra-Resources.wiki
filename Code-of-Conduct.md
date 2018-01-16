@@ -5,10 +5,10 @@ of all its members, ensuring that each and every one is nurtured, encouraged, an
 to pursue and develop their interest in technology, software development, and professional enhancement.
 The club believes that it is important that members, committee, administrators and any partners
 associated with the club should, at all times, show respect and understanding for
-the safety and welfare of others, regardless of age gender, sex, sexual orientation, religion, politics,
-socioeconomic status, interests, or lack thereof. In this effort, members are encouraged to be open
-at all times and to share any concerns or complaints that they may have about any aspect of the club
-with any member of the committee or the executive team.
+the safety and welfare of others, regardless of age, gender, sex, sexual orientation, physical appearance,
+religion, politics, socioeconomic status, interests, or lack thereof. In this effort, members
+are encouraged to be open at all times and to share any concerns or complaints that they may have
+about any aspect of the club with any member of the committee or the executive team.
 
 The intention of this document is to establish clear expectations and acceptable behavior from
 the members and associated partners of _Coffee n' Code UW_, to ensure an environment
