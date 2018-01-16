@@ -1,5 +1,4 @@
 # Purpose
-
 _Coffee n' Code UW_ is fully committed to safeguarding and promoting the well-being
 of all its members, ensuring that each and every one is nurtured, encouraged, and empowered
 to pursue and develop their interest in technology, software development, and professional enhancement.
@@ -35,13 +34,28 @@ of respect you would expect to be shown to you.
 premises or whilst representing the club.
 * bullying of any sort will not be tolerated.
 
-# Deliberate or Unintended
+## Deliberate or Unintended Behaviour
 Unacceptable conduct may be deliberate or unintended. The test is whether a
 reasonable person knows or ought to know that such behaviour would be
 considered unwelcome or inappropriate by the recipient.
 
-# Violations
-s The Board of Directors, it’s Officers and the Management of the Club has the
-authority, as set out in the Club Bylaws, to enforce this Code of Conduct Policy
-against any members who are in violation. This may include suspension of rights
-and privileges of the offending Member and/or Expulsion from the Club.
+# Experiencing Unacceptable Behaviour
+The Executive Team and the Committee members are herein referred to as the Officers, or singularly as _Officer_.
+
+If you notice a dangerous situation, someone in distress, or violations of this Code of Conduct,
+contact an Officer immediately. No situation is considered inconsequential, and we rely on the alertness and initiative
+of each individual to grow a conscious and accountable community. All reporters will retain the right to be anonymous.
+If the situation is urgent and/or of significant gravity, the reporter is encouraged to notify other services available
+to them, including but not limited to the Police, Emergency, and Social Services. **Safety will always be the first priority of _Coffee n' Code UW_**.
+
+Upon receiving a complaint the Officer will inform the first of the following people who is not personally
+involved in the situation, or in a close relationship with the someone involved in the situation and is available.
+This person shall handle the complaint and shall hereafter be referred to as the _Handling Officer_.
+1. One of the co-Presidents
+2. The Vice President of Operations
+3. Any other member of the Executive team
+4. Any member of the committee
+
+The _Handling Officer_ will interview the subject of the complaint and any witnesses and consult with other relevant Officers to gather all necessary information for deliberation. Each member of the Executive team and the Committee involved in the deliberation shall be familiar with University Policies 33, 34, and 42. The deliberation will me made
+in adherence to all University policies, laws, and bylaws, and all possible efforts and considerations will be made
+to deliver a just and equitable resolution to the situation.
