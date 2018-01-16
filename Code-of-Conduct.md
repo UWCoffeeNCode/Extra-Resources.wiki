@@ -20,16 +20,17 @@ associated with _Coffee n' Code UW_ have given their consent to be bound by arti
 As a member or associated partner of _Coffee n' Code UW_, you are expected to
 abide by the following code of practice:
 * you must take responsibility for ensuring they are up to date
-with the rules, understand and adhere to them.
+with the rules, understand and adhere to them
 * you must respect the rights, dignity, and worth of all
 participants regardless of age, gender, sex, sexual orientation, physical appearance,
-religion, politics, socioeconomic status, interests, or lack thereof.
+religion, politics, socioeconomic status, interests, or lack thereof
 * you should be a positive role model and treat other individuals with the same level
-of respect you would expect to be shown to you.
-* use correct and proper language at all times.
+of respect you would expect to be shown to you
+* use correct and proper language at all times
 * you are not allowed to smoke, consume alcohol or drugs on club
-premises or whilst representing the club.
-* bullying of any sort will not be tolerated.
+premises or whilst representing the club
+* you must never engage in violence, physical or otherwise
+* bullying of any sort will not be tolerated
 
 ## Deliberate or Unintended Behaviour
 Unacceptable conduct may be deliberate or unintended. The test is whether a
