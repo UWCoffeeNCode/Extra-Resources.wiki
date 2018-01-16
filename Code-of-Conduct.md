@@ -21,37 +21,19 @@ associated with _Coffee n' Code UW_ have given their consent to be bound by arti
 # Committee-Specific Provisions
 
 # Expected Behaviour
-As a member of NAME OF CLUB, you are expected to abide by the following code
-of practice:
- All members must take responsibility in ensuring they are up to date
+As a member or associated partner of _Coffee n' Code UW_, you are expected to
+abide by the following code of practice:
+* you must take responsibility for ensuring they are up to date
 with the rules, understand and adhere to them.
-
-All members must respect the rights, dignity and worth of all
-participants regardless of age, gender, ability, race, cultural
-background, religious beliefs or sexual identity.
- Members should recognise the valuable contribution made by coaches and
-officials who are usually volunteers. They give their time and resources to
-provide netball for you.
- All members must respect officials and publicly accept their
-decisions.
- All members should be a positive role model, treat other players and
-officials with the same level of respect you would expect to be shown
-to you.
-
-Use correct and proper language at all times.
-
-Members are not allowed to smoke, consume alcohol or drugs on club
+* you must respect the rights, dignity, and worth of all
+participants regardless of age, gender, sex, sexual orientation, physical appearance,
+religion, politics, socioeconomic status, interests, or lack thereof.
+* you should be a positive role model and treat other individuals with the same level
+of respect you would expect to be shown to you.
+* use correct and proper language at all times.
+* you are not allowed to smoke, consume alcohol or drugs on club
 premises or whilst representing the club.
-
-Members should keep to agreed timings for training and competitions
-or inform their coach or team manager if they are going to be late.
- Members must wear suitable kit for training and match sessions, as
-agreed with the coach/team manager.
-
-Members must pay any fees for training or events promptly.
- Bullying of any sort will not be tolerated.
- Bullying of any sort will not be tolerated. Encourage everyone to enjoy sport
-and understand that people have different motivations for taking part.
+* bullying of any sort will not be tolerated.
 
 # Deliberate or Unintended
 Unacceptable conduct may be deliberate or unintended. The test is whether a
