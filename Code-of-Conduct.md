@@ -1,32 +1,22 @@
 # Purpose
-The intention of this policy is to establish clear and acceptable behavior
-expectations for the Vancouver Golf Club members and guests. It is not intended to
-restrict the rights of anyone but rather to ensure that all members and guests are
-treated with respect while enjoying the VGC golf course, practice facilities and
-Clubhouse. The Club deems that upon payment of membership or guest fees, all
-members and guests have given their consent to be bound by this code of conduct.
-
-The objective of this policy is to ensure an environment that is free from
-discrimination, harassment, abuse and violence for members, employees and
-visitors of the Club. The Club’s goal is an environment where everyone is treated
-with dignity and respect.
 
 _Coffee n' Code UW_ is fully committed to safeguarding and promoting the well-being
 of all its members, ensuring that each and every one is nurtured, encouraged, and empowered
-to pursue and develop their interest in technology and software development. The club
-believes that it is important that members, committee, administrators and any partners
+to pursue and develop their interest in technology, software development, and professional enhancement.
+The club believes that it is important that members, committee, administrators and any partners
 associated with the club should, at all times, show respect and understanding for
 the safety and welfare of others, regardless of age gender, sex, sexual orientation, religion, politics,
-socioeconomic status, interests, or lack thereof.  Therefore, members are encouraged to be open
-at all times and to share any concerns or complaints that they may have about any
-aspect of the club with NAME AND POSITION.
+socioeconomic status, interests, or lack thereof. In this effort, members are encouraged to be open
+at all times and to share any concerns or complaints that they may have about any aspect of the club
+with any member of the committee or the executive team.
 
-By applying for and accepting membership in the Club, every member is deemed to
-agree to the following:
-1. The privileges and rights of member are governed by the Club Bylaws and
-Policies; and
-2. The conduct of each member is subject to the Club Bylaws, Policies, Rules
-and Regulations.
+The intention of this document is to establish clear and acceptable behavior
+expectations for the members and associated partners of _Coffee n' Code UW_, to ensure an environment
+that is free from discrimination, harassment, abuse, and violence. It is not
+intended to restrict the rights of anyone but rather to ensure that all persons are
+treated with dignity and respect. The club deems that any individual intending to be
+associated with itself have given their consent to be bound by articles of this code of conduct.
+
 
 # Committee-Specific Provisions
 
