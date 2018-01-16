@@ -40,7 +40,7 @@ reasonable person knows or ought to know that such behaviour would be
 considered unwelcome or inappropriate by the recipient.
 
 # Experiencing Unacceptable Behaviour
-The Executive Team and the Committee members are herein referred to as the Officers, or singularly as _Officer_.
+The Executive Team and the Committee members are herein referred to as the _Officers_, or singularly as _Officer_.
 
 If you notice a dangerous situation, someone in distress, or violations of this Code of Conduct,
 contact an Officer immediately. No situation is considered inconsequential, and we rely on the alertness and initiative
