@@ -40,6 +40,7 @@ reasonable person knows or ought to know that such behaviour would be
 considered unwelcome or inappropriate by the recipient.
 
 # Experiencing Unacceptable Behaviour
+## Reporting a violation of the Code of Conduct
 The Executive Team and the Committee members are herein referred to as the _Officers_, or singularly as _Officer_.
 
 If you notice a dangerous situation, someone in distress, or violations of this Code of Conduct,
@@ -48,6 +49,7 @@ of each individual to grow a conscious and accountable community. All reporters 
 If the situation is urgent and/or of significant gravity, the reporter is encouraged to notify other services available
 to them, including but not limited to the Police, Emergency, and Social Services. **Safety will always be the first priority of _Coffee n' Code UW_**.
 
+## Handling a violation
 Upon receiving a complaint the Officer will inform the first of the following people who is not personally
 involved in the situation, or in a close relationship with the someone involved in the situation and is available.
 This person shall handle the complaint and shall hereafter be referred to as the _Handling Officer_.
