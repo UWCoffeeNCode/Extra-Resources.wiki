@@ -16,9 +16,6 @@ intended to restrict the rights of anyone; rather, to ensure that all persons ar
 treated with dignity and respect. To this end, it is understood that any individual intending to be
 associated with _Coffee n' Code UW_ have given their consent to be bound by articles of this code of conduct.
 
-
-# Committee-Specific Provisions
-
 # Expected Behaviour
 As a member or associated partner of _Coffee n' Code UW_, you are expected to
 abide by the following code of practice:
@@ -40,9 +37,10 @@ reasonable person knows or ought to know that such behaviour would be
 considered unwelcome or inappropriate by the recipient.
 
 # Experiencing Unacceptable Behaviour
-## Reporting a violation of the Code of Conduct
+
 The Executive Team and the Committee members are herein referred to as the _Officers_, or singularly as _Officer_.
 
+## Reporting a violation of the Code of Conduct
 If you notice a dangerous situation, someone in distress, or violations of this Code of Conduct,
 contact an Officer immediately. No situation is considered inconsequential, and we rely on the alertness and initiative
 of each individual to grow a conscious and accountable community. All reporters will retain the right to be anonymous.
@@ -61,3 +59,18 @@ This person shall handle the complaint and shall hereafter be referred to as the
 The _Handling Officer_ will interview the subject of the complaint and any witnesses and consult with other relevant Officers to gather all necessary information for deliberation. Each member of the Executive team and the Committee involved in the deliberation shall be familiar with University Policies 33, 34, and 42. The deliberation will me made
 in adherence to all University policies, laws, and bylaws, and all possible efforts and considerations will be made
 to deliver a just and equitable resolution to the situation.
+
+## Consequences for Unacceptable Behavior
+Once the deliberation against the violation of the Code of Conduct has concluded, the _Handling Officer_ is responsible
+for disseminating the resolution to all involved parties within a reasonable time. In order to avoid a subsequent
+incident, the resolution may involve one or more action towards the violator of the Code of Conduct. The possible
+actions may include, but are not limited to, the following:
+* A verbal warning, clearly communicating the offending behaviour and further consequences of a repeat incident
+* A suspension, for a limited time or indefinitely, from future events spaces arranged by _Coffee n' Code UW_
+* A suspension, for a limited time or indefinitely, from using resources of, or representing a role in, _Coffee n' Code UW_
+* Expulsion from, and severing any associations with, _Coffee n' Code UW_
+* A formal complaint through University policy, such as 33, 34, and 42.
+
+
+# Contacts
+$$$$$$ Contact Info Here $$$$$$$$
