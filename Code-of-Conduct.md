@@ -19,7 +19,7 @@ associated with _Coffee n' Code UW_ have given their consent to be bound by arti
 # Expected Behaviour
 As a member or associated partner of _Coffee n' Code UW_, you are expected to
 abide by the following code of practice:
-* you must take responsibility for ensuring they are up to date
+* you must take responsibility for ensuring you are up to date
 with the rules, understand and adhere to them
 * you must respect the rights, dignity, and worth of all
 participants regardless of age, gender, sex, sexual orientation, physical appearance,
@@ -74,4 +74,16 @@ actions may include, but are not limited to, the following:
 
 
 # Contacts
-$$$$$$ Contact Info Here $$$$$$$$
+e-mail: uwcoffeencode@gmail.com
+
+co-President Christina Lee
+* 647 219 3977
+* christina.lee@uwaterloo.ca
+
+co-President Grace Hernendez
+* 
+*
+
+VP Operations Annie Zhang
+* 
+*
