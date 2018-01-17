@@ -81,9 +81,9 @@ co-President Christina Lee
 * christina.lee@uwaterloo.ca
 
 co-President Grace Hernendez
-* 
-*
+* a
+* a
 
 VP Operations Annie Zhang
-* 
-*
+* a
+* a
