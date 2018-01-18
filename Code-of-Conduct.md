@@ -88,5 +88,6 @@ VP Operations Annie Zhang
 * a
 * a
 
-Chief Troublemaking Officer
-* ahrarmonsur@gmail.com
+Mentors
+* Ahrar Monsur: ahrarmonsur@gmail.com
+* Victor Reyes: vreyesos@uwaterloo.ca
