@@ -23,3 +23,4 @@ Miscellaneous Resources:
 ------------------------
 - To learn about our shared responsibility towards each other, check out our [Code of Conduct](https://github.com/UWCoffeeNCode/resources/wiki/Code-of-Conduct)
 - For more resources, visit the [UW Coffee n' Code Wiki](https://github.com/UWCoffeeNCode/resources/wiki) (it will be continually growing!)
+- [Our Facebook page](https://www.facebook.com/UWCoffeeNCode/)
