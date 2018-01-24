@@ -77,16 +77,14 @@ actions may include, but are not limited to, the following:
 e-mail: uwcoffeencode@gmail.com
 
 co-President Christina Lee
-* 647 219 3977
+* (647) 219-3977
 * christina.lee@uwaterloo.ca
 
 co-President Grace Hernendez
-* a
-* a
+* dennicegrace.her@gmail.com
 
 VP Operations Annie Zhang
-* a
-* a
+* You have permission to go bother Annie about her email address! 
 
 Mentors
 * Ahrar Monsur: ahrarmonsur@gmail.com
