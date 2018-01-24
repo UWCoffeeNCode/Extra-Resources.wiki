@@ -13,8 +13,9 @@ To help you follow along with the day's discussions, here are the [slides](https
 Resources for the Lesson 1: Fractals
 ------------------------------------
 - Following along with the lesson using the [Code Repository](https://github.com/UWCoffeeNCode/Lessons/blob/master/Lesson1.py)
-- For an advanced look into the fractals lesson, here is [Michael Even's Github Repository](https://github.com/MichaelAEden/PyFractalsCondensed)
+- For an advanced look into the fractals lesson, here is [Michael Even's Github Repository](https://github.com/MichaelAEden/PyFractalsCondensed) ([download zip](https://github.com/MichaelAEden/PyFractalsCondensed/archive/master.zip))
 - To help you install Python easily, you may want to use [Conda Package Manager](https://conda.io/miniconda.html)
+    - [here](https://conda.io/docs/user-guide/install/index.html) are the instructions to install it
 - [Sublime Text 3](https://www.sublimetext.com/3) is a great text editor to get coding
 
 
