@@ -4,7 +4,7 @@ Logistics
 ---------
 **When: Wednesday, January 24th, 2018 @ 6:30 PM EST**
 
-**Where: University of Waterloo Engineering E5 Building, Room 6006**
+**Where: University of Waterloo Engineering E5 Building, Room 6006 [(here is a map)](https://www.google.ca/maps/place/Engineering+5,+200+University+Ave+W,+Waterloo,+ON+N2L+3E9/data=!4m2!3m1!1s0x882bf4011c244c4f:0xb10643898bf7c87?sa=X&ved=0ahUKEwjq2c-I5u_YAhVIVK0KHb1KC3sQ8gEIKDAA)**
 
 Take a look at our [event calendar](https://docs.google.com/document/d/1PqcvsbL0L7lWhMiDHcR--o-YVVzEblLrcrPT0rypoD4) for information on future official meetings, unofficial gatherings, and other activities.
 
