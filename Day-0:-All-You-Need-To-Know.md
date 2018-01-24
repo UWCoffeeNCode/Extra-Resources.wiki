@@ -10,7 +10,7 @@ Take a look at our [event calendar](https://docs.google.com/document/d/1PqcvsbL0
 
 To help you follow along with the day's discussions, here are the [slides](https://docs.google.com/presentation/d/1HMA3PEOtRMGjKJUa8DVDh8AB6mZZt58sbSSE0lM01nE/edit#slide=id.p5).
 
-Resources for the Lesson 1: Fractals
+Resources for Lesson 1: Fractals
 ------------------------------------
 - Following along with the lesson using the [Code Repository](https://github.com/UWCoffeeNCode/Lessons/blob/master/Lesson1.py)
 - For an advanced look into the fractals lesson, here is [Michael Even's Github Repository](https://github.com/MichaelAEden/PyFractalsCondensed) ([download zip file](https://github.com/MichaelAEden/PyFractalsCondensed/archive/master.zip))
