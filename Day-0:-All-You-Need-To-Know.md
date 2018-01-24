@@ -18,4 +18,4 @@ Resources for the Lesson 1: Fractals
 
 Miscellaneous Resources:
 ------------------------
-- To learn about our responsibility towards each other, check out our [Code of Conduct](https://github.com/UWCoffeeNCode/resources/wiki/Code-of-Conduct)
+- To learn about our shared responsibility towards each other, check out our [Code of Conduct](https://github.com/UWCoffeeNCode/resources/wiki/Code-of-Conduct)
