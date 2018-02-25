@@ -1,6 +1,6 @@
 1. [Hello World! ‐ An Introduction](https://github.com/UWCoffeeNCode/resources/wiki)
 2. [Code of Conduct](https://github.com/UWCoffeeNCode/resources/wiki/Code-of-Conduct)
-3. [Meeting Notes]
+3. Meeting Notes
     1. [Meeting 0: Kickoff!](https://github.com/UWCoffeeNCode/resources/wiki/Meeting-0)
 4. [Infosheets](https://github.com/UWCoffeeNCode/resources/wiki/Infosheets)
 	1. [The Anatomy and Function of a Webserver](https://github.com/UWCoffeeNCode/resources/wiki/The-Anatomy-and-Function-of-a-Webserver)
