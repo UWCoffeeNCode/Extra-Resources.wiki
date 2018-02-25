@@ -4,5 +4,5 @@
 	1. [Meeting 0: Kickoff!](https://github.com/UWCoffeeNCode/resources/wiki/Meeting-0)
 4. [Infosheets](https://github.com/UWCoffeeNCode/resources/wiki/Infosheets)
 	1. [The Anatomy and Function of a Webserver](https://github.com/UWCoffeeNCode/resources/wiki/The-Anatomy-and-Function-of-a-Webserver)
-	2. Internet of Things
-		1. [Message Queuing using MQTT and Mosquitto](https://github.com/UWCoffeeNCode/resources/wiki/Message-Queuing-using-MQTT-and-Mosquitto)
+5. Internet of Things Series
+	1. [Message Queuing using MQTT and Mosquitto](https://github.com/UWCoffeeNCode/resources/wiki/Message-Queuing-using-MQTT-and-Mosquitto)
