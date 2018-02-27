@@ -1,4 +1,6 @@
 # What is JavaScript?
+JavaScript is arguably one of the most important programming languages these days. You can hardly have a conversation about software development, as a beginner or professional, without JavaScript The rise of the web has taken JavaScript places it was never conceived to be. 
+
 To answer this question, let's start with a direct exerpt from our beloved Wikipedia:
 > JavaScript (/ˈdʒɑːvəˌskrɪpt/[6]), often abbreviated as JS, is a high-level, interpreted programming language. It is a language which is also characterized as dynamic, weakly typed, prototype-based and multi-paradigm.
 
@@ -22,4 +24,4 @@ With this understanding of _what_ JavaScript is, we can move on to learning abou
 	
 # Why JavaScript is important
 # Quirks of JavaScript
-- wat.
+- ["Wat" _by Gary Bernhardt_](https://www.destroyallsoftware.com/talks/wat): A funny compilation of JavaScript's foibles that make you go, "Wat?!"
