@@ -22,3 +22,4 @@ With this understanding of _what_ JavaScript is, we can move on to learning abou
 	
 # Why JavaScript is important
 # Quirks of JavaScript
+- wat.
