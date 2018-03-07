@@ -20,7 +20,7 @@ GitHub is a company that provides a web-based hosting service for Git version co
 | Git Handbook | 10 minutes | https://guides.github.com/introduction/git-handbook/ |
 | **Learn Git Branching (with visuals!)** | 30 minutes | https://learngitbranching.js.org/ |
 
-![alt text](https://github.com/UWCoffeeNCode/Lessons/blob/master/W18/Week%2010/Img/github%20resources.png "GitHub Guides Screenshot")
+[![alt text](https://github.com/UWCoffeeNCode/Lessons/blob/master/W18/Week%2010/Img/github%20resources.png "GitHub Guides Screenshot")](https://guides.github.com/)
 
 - All GitHub Guides: https://guides.github.com/
 
