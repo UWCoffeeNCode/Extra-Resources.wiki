@@ -1,10 +1,12 @@
 # Introduction to Git & GitHub
 
 ## What is Git?
-Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.
+Git is a version control system for tracking changes to computer files of any type including code [1]. Using Git, we are able to save the current version of our code and also restore an older version of our code. 
+
+This ability to control the version of our files and code becomes especially important when working on large projects where many changes are made over the course of development and when working with other programmers requires files to be shared and worked on at the same time.
 
 ## What is GitHub?
-Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.
+GitHub is a company that provides a web-based hosting service for Git version control. GitHub includes additional features such as wikis for every project, bug tracking, and more [2].
 
 ## GitHub Resources to Explore:
 
@@ -28,3 +30,6 @@ Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem
 | **Interactive Git Tutorial** | 15 minutes | https://try.github.io/levels/1/challenges/1 |
 | Udacity Git Tutorial | | https://blog.udacity.com/2015/06/a-beginners-git-github-tutorial.html |
 
+### References
+- [1] Wikipedia (https://en.wikipedia.org/wiki/Git)
+- [2] Wikipedia (https://en.wikipedia.org/wiki/GitHub)
