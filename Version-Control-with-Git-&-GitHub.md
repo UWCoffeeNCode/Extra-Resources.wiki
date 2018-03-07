@@ -8,17 +8,18 @@ Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem
 
 ## GitHub Resources to Explore:
 
-![alt text](https://github.com/UWCoffeeNCode/Lessons/blob/master/W18/Week%2010/Img/github%20resources.png "GitHub Guides Screenshot")
-
-- All GitHub Guides: https://guides.github.com/
-
 | Guide Name | Reading Time | Link |
 | ---------- | ------------ | ---- |
 | **Understanding the GitHub Flow** | 5 minutes | https://guides.github.com/introduction/flow/ |
 | **Hello World in GitHub** | 10 minutes | https://guides.github.com/activities/hello-world/ |
 | Forking Projects | 4 minutes | https://guides.github.com/activities/forking/ |
+| **Interactive Markdown Tutorial** | | http://commonmark.org/help/tutorial/index.html |
 | Mastering Markdown | 3 minutes | https://guides.github.com/features/mastering-markdown/ |
 | Git Handbook | 10 minutes | https://guides.github.com/introduction/git-handbook/ |
+
+![alt text](https://github.com/UWCoffeeNCode/Lessons/blob/master/W18/Week%2010/Img/github%20resources.png "GitHub Guides Screenshot")
+
+- All GitHub Guides: https://guides.github.com/
 
 ## Git Resources to Explore:
 
