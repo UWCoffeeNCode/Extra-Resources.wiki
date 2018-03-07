@@ -6,7 +6,7 @@ Git is a version control system for tracking changes to computer files of any ty
 This ability to control the version of our files and code becomes especially important when working on large projects where many changes are made over the course of development and when working with other programmers requires files to be shared and worked on at the same time.
 
 ## What is GitHub?
-GitHub is a company that provides a web-based hosting service for Git version control. GitHub includes additional features such as wikis for every project, bug tracking, and more [2].
+GitHub is a company that provides a web-based hosting service for Git version control. GitHub includes additional features such as wikis for every project, bug tracking, and more [[2]](https://github.com/UWCoffeeNCode/resources/wiki/Version-Control-with-Git-&-GitHub#references).
 
 ## GitHub Resources to Explore:
 
