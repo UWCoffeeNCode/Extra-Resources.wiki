@@ -8,7 +8,7 @@ Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem
 
 ## GitHub Resources to Explore:
 
-![alt text](https://github.com/UWCoffeeNCode/Lessons/blob/master/W18/Week%2010/github%20resources.png "GitHub Guides Screenshot")
+![alt text](https://github.com/UWCoffeeNCode/Lessons/blob/master/W18/Week%2010/Img/github%20resources.png "GitHub Guides Screenshot")
 
 - All GitHub Guides: https://guides.github.com/
 
