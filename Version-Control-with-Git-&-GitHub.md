@@ -1,7 +1,7 @@
 # Introduction to Git & GitHub
 
 ## What is Git?
-Git is a version control system for tracking changes to computer files of any type including code [1]. Using Git, we are able to save the current version of our code and also restore an older version of our code. 
+Git is a version control system for tracking changes to computer files of any type including code [[1]](https://github.com/UWCoffeeNCode/resources/wiki/Version-Control-with-Git-&-GitHub#references). Using Git, we are able to save the current version of our code and also restore an older version of our code. 
 
 This ability to control the version of our files and code becomes especially important when working on large projects where many changes are made over the course of development and when working with other programmers requires files to be shared and worked on at the same time.
 
