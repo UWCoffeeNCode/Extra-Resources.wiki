@@ -22,8 +22,6 @@ GitHub is a company that provides a web-based hosting service for Git version co
 
 [![alt text](https://github.com/UWCoffeeNCode/Lessons/blob/master/W18/Week%2010/Img/github%20resources.png "GitHub Guides Screenshot")](https://guides.github.com/)
 
-- All GitHub Guides: https://guides.github.com/
-
 ## Git Resources to Explore:
 
 | Guide Name | Reading Time | Link |
