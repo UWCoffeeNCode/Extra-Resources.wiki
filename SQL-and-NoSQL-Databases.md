@@ -6,6 +6,11 @@ A database is a
 
 SQL stands for **S**tructured **Q**uery **L**anguage. An SQL database is a **relational** database meaning that 
 
+## SQL & Relational Database Terminology 
+| asdf | asdf |
+| --- | --- |
+Row | Record | A data set representing a single item
+
 ### SQL Examples:
 
 ![MS Access DB Diagram]()
@@ -20,4 +25,13 @@ A NoSQL database is a **non-relational** database meaning that
 
 ### NoSQL Examples:
 
+## Database Terminology & Concepts [[1]](https://github.com/UWCoffeeNCode/resources/wiki/SQL-and-NoSQL-Databases/_edit#references)
+| SQL/Relational Database Term | NoSQL/MongoDB Term |
+| --- | --- |
+database | database
+table | collection
+row | document/BSON document
+column | field
 
+#### References
+- [1] Wikipedia (https://en.wikipedia.org/wiki/Relational_database)
