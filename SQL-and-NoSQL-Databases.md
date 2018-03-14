@@ -16,15 +16,44 @@ Think of a table as a collection of people, each person being an entry or "recor
 | Word | Plain English |
 | --- | --- |
 table | a set of data elements, containing columns of data fields and rows of entries
-record | an entry to the table; an instance of what the table is collecting, with necessary fields
+record (or row) | an entry to the table; an instance of what the table is collecting, with necessary fields
+column | vertical grouping on table; indicates the fields in a given table 
+field | a single data structure for a single piece of data
 
-### SQL Examples:
+### MySQL Examples:
 
 ![MS Access DB Diagram]()
 
 ![MySQL DB Screenshot]()
 
-insert queries here?
+**Showing the columns of a MySQL database**
+`
+SHOW COLUMNS FROM `players_two`;
+
++---------------------------+-------------+------+-----+---------+-------------------+
+| Field                     | Type        | Null | Key | Default | Extra             |
++---------------------------+-------------+------+-----+---------+-------------------+
+| id                        | int(11)     | NO   | PRI | NULL    | STORED GENERATED  |
+| player_and_games          | json        | NO   |     | NULL    |                   |
+| names_virtual             | varchar(20) | NO   | MUL | NULL    | VIRTUAL GENERATED |
+| times_virtual             | int(11)     | NO   | MUL | NULL    | VIRTUAL GENERATED |
+| tennis_won_virtual        | int(11)     | NO   | MUL | NULL    | VIRTUAL GENERATED |
+| tennis_lost_virtual       | int(11)     | NO   | MUL | NULL    | VIRTUAL GENERATED |
+| battlefield_level_virtual | int(11)     | NO   | MUL | NULL    | VIRTUAL GENERATED |
++---------------------------+-------------+------+-----+---------+-------------------+
+`
+
+**A more complex query...**
+`
+SELECT `id`, `names_virtual`, `tennis_won_virtual`, `battlefield_level_virtual`, `times_virtual` FROM `players` WHERE (`battlefield_level_virtual` > 50 AND  `tennis_won_virtual` > 50) ORDER BY `times_virtual` ASC;
+
++----+---------------+--------------------+---------------------------+---------------+
+| id | names_virtual | tennis_won_virtual | battlefield_level_virtual | times_virtual |
++----+---------------+--------------------+---------------------------+---------------+
+|  5 | Phil          |                130 |                        98 |             7 |
+|  6 | Henry         |                 68 |                        87 |            17 |
++----+---------------+--------------------+---------------------------+---------------+
+`
 
 ## What is NoSQL?
 
