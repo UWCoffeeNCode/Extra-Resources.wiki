@@ -12,13 +12,13 @@ When the data has **few or no relationships**, or **frequently changing relation
 
 ## What is a [Relational (SQL) Database](https://en.wikipedia.org/wiki/Relational_database)?
 
-SQL stands for **S**tructured **Q**uery **L**anguage. An SQL database is a **relational** database meaning that data is stored in tables, records, in which relationships between tables are well defined. This means allows us to tables can retrieve data from other tables. 
+SQL stands for **S**tructured **Q**uery **L**anguage. An SQL database is a **relational** database meaning that data is stored in tables, records, in which relationships between tables are well defined. This allows us to use tables to retrieve data from other tables. 
 
-Think of a table as a collection of people, each person being an entry or "record" in the table. There may be one table named "Engineering Students" and another table named "UWaterloo Clubs". These are collections of people and clubs, respectively. A student part of "Engineering Students" can also relate to multiple clubs under the "UWaterloo Clubs" table. This is called a **one to many relation**. In general, there are multiple different dependencies:
+Think of a table as a collection of people, each person being an entry, or "record", in the table. There may be one table named "Engineering Students" and another table named "UWaterloo Clubs". These are collections of people and clubs, respectively. A student part of "Engineering Students" can also relate to multiple clubs under the "UWaterloo Clubs" table. This is called a **one-to-many relation**. In general, there are multiple different dependencies:
 
-1. **One to One**: one record relates to only one other record in another table
-2. **One to Many**: one record relates to many records in another table
-3. **Many to Many**: many table records relate to many other table records in another table
+1. **One-to-One**: one record relates to only one other record in another table
+2. **One-to-Many**: one record relates to many records in another table
+3. **Many-to-Many**: many table records relate to many other table records in another table
 
 ## SQL & Relational Database Terminology 
 | Word | Plain English |
