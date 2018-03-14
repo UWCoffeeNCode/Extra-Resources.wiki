@@ -1,6 +1,20 @@
 # What is a Database?
 
-A database is a 
+A database is an organized collection of data [[1]](https://en.wikipedia.org/wiki/Database). Databases are especially important when there are large amounts of data being collected, stored, and analyzed.
+
+### Database Examples in Real-Life:
+
+* University of Waterloo stores all student information (student ID, first name, last name, grades, etc.) in the form of a database
+* 
+* 
+
+### Relational Databases vs. Non-Relational Databases
+
+Information stored within databases may or may not have strong relationships between each other. As programmers, it is in our best interest to understand whether or not there are strong relationships between our data, because this determines what type of database is best suited for our task.
+
+When the data has **many relationships**, we ideally **relational (SQL)** databases.
+
+When the data has **few or no relationships**, we ideally use **non-relational (NoSQL)** databases.
 
 ## What is SQL?
 
@@ -70,4 +84,5 @@ row | document/BSON document
 column | field
 
 #### References
+- [1] Wikipedia (https://en.wikipedia.org/wiki/Database)
 - [1] Wikipedia (https://en.wikipedia.org/wiki/Relational_database)
