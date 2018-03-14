@@ -16,15 +16,15 @@ When the data has **many relationships**, we ideally **relational (SQL)** databa
 
 When the data has **few or no relationships**, we ideally use **non-relational (NoSQL)** databases.
 
-## What is SQL?
+## What is a Relational (SQL) Database?
 
-SQL stands for **S**tructured **Q**uery **L**anguage. An SQL database is a **relational** database meaning that data is stored in tables, records, in which relationships between tables are well defined. This means that tables can retrieve data from other tables. 
+SQL stands for **S**tructured **Q**uery **L**anguage. An SQL database is a **relational** database meaning that data is stored in tables, records, in which relationships between tables are well defined. This means allows us to tables can retrieve data from other tables. 
 
 Think of a table as a collection of people, each person being an entry or "record" in the table. There may be one table named "Engineering Students" and another table named "UWaterloo Clubs". These are collections of people and clubs, respectively. A student part of "Engineering Students" can also relate to multiple clubs under the "UWaterloo Clubs" table. This is called a **one to many relation**. In general, there are multiple different dependencies:
-1. One to One: one record relates to another record in another table
-2. One to Many: one record relates to many records in another table
-3. Many to One: many records relate to another table record
-4. Many to Many: many table records relate to many other table records in another table
+
+1. **One to One**: one record relates to another record in another table
+2. **One to Many**: one record relates to many records in another table
+3. **Many to Many**: many table records relate to many other table records in another table
 
 ## SQL & Relational Database Terminology 
 | Word | Plain English |
@@ -40,36 +40,7 @@ field | a single data structure for a single piece of data
 
 ![MySQL DB Screenshot]()
 
-**Showing the columns of a MySQL database**
-```
-SHOW COLUMNS FROM `players_two`;
-
-+---------------------------+-------------+------+-----+---------+-------------------+
-| Field                     | Type        | Null | Key | Default | Extra             |
-+---------------------------+-------------+------+-----+---------+-------------------+
-| id                        | int(11)     | NO   | PRI | NULL    | STORED GENERATED  |
-| player_and_games          | json        | NO   |     | NULL    |                   |
-| names_virtual             | varchar(20) | NO   | MUL | NULL    | VIRTUAL GENERATED |
-| times_virtual             | int(11)     | NO   | MUL | NULL    | VIRTUAL GENERATED |
-| tennis_won_virtual        | int(11)     | NO   | MUL | NULL    | VIRTUAL GENERATED |
-| tennis_lost_virtual       | int(11)     | NO   | MUL | NULL    | VIRTUAL GENERATED |
-| battlefield_level_virtual | int(11)     | NO   | MUL | NULL    | VIRTUAL GENERATED |
-+---------------------------+-------------+------+-----+---------+-------------------+
-```
-
-**A more complex query...**
-```
-SELECT `id`, `names_virtual`, `tennis_won_virtual`, `battlefield_level_virtual`, `times_virtual` FROM `players` WHERE (`battlefield_level_virtual` > 50 AND  `tennis_won_virtual` > 50) ORDER BY `times_virtual` ASC;
-
-+----+---------------+--------------------+---------------------------+---------------+
-| id | names_virtual | tennis_won_virtual | battlefield_level_virtual | times_virtual |
-+----+---------------+--------------------+---------------------------+---------------+
-|  5 | Phil          |                130 |                        98 |             7 |
-|  6 | Henry         |                 68 |                        87 |            17 |
-+----+---------------+--------------------+---------------------------+---------------+
-```
-
-## What is NoSQL?
+## What is a Non-Relational (NoSQL) Database?
 
 A NoSQL database is a **non-relational** database meaning that
 
@@ -82,6 +53,16 @@ database | database
 table | collection
 row | document/BSON document
 column | field
+
+# Querying from a Database
+
+In order to retrieve information from a database (SQL or NoSQL), we as programmers need to write a **query**. A query is code that pulls desired information from a database. Although a query is often one-line of code, it is good practice to stylize a given query into multiples lines for ease of readability. To learn more about querying, please see the list below: 
+
+# Additional Database Resources
+
+- [Quackit](https://www.quackit.com/microsoft_access/tutorial/), MS Access Tutorial 
+- [w3schools](https://www.w3schools.com/sql/default.asp), SQL Tutorial
+- [tutorialspoint](https://www.tutorialspoint.com/mongodb/index.htm), MongoDB Tutorial
 
 #### References
 - [1] Wikipedia (https://en.wikipedia.org/wiki/Database)
