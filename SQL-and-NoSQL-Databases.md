@@ -6,7 +6,7 @@ A database is an organized collection of data. Collecting, storing, and analyzin
 
 Information stored within databases may or may not have strong relationships between each other. As programmers, it is in our best interest to understand whether or not there are strong relationships between our data, because this determines what type of database is best suited for our task.
 
-When the data has **many relationships**, we ideally **relational (SQL)** databases.
+When the data has **many relationships**, we ideally use **relational (SQL)** databases.
 
 When the data has **few or no relationships**, we ideally use **non-relational (NoSQL)** databases.
 
