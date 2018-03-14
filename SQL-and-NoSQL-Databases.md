@@ -28,7 +28,7 @@ field | a single data structure for a single piece of data
 
 **Showing the columns of a MySQL database**
 `
-SHOW COLUMNS FROM `players_two`;
+SHOW COLUMNS FROM /`players_two/`;
 
 +---------------------------+-------------+------+-----+---------+-------------------+
 | Field                     | Type        | Null | Key | Default | Extra             |
