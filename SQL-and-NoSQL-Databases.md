@@ -48,23 +48,16 @@ A NoSQL database is a **non-relational** database meaning that
 - Elasticsearch
 - Couchbase
 
-## NoSQL & Non-Relational Database Terminology
+## Analogous Terminology between SQL & [MongoDB](https://docs.mongodb.com/manual/reference/sql-comparison/) (NoSQL Database)
 
-| Word | Plain English |
-| --- | --- |
-table | a set of data elements, containing columns of data fields and rows of entries
-record (or row) | an entry to the table; an instance of what the table is collecting, with necessary fields
-column | vertical grouping on table; indicates the fields in a given table 
-field | a single data structure for a single piece of data
-
-## Analogous Terminology between SQL & NoSQL [[1]](https://github.com/UWCoffeeNCode/resources/wiki/SQL-and-NoSQL-Databases/_edit#references)
-
-| SQL/Relational Database Term | NoSQL/Non-Relational DatabaseTerm |
+| SQL | MongoDB |
 | --- | --- |
 database | database
 table | collection
 row | document/BSON document
 column | field
+table joins | $lookup, embedded documents
+primary key | primary key
 
 # Querying from a Database
 
@@ -75,8 +68,3 @@ In order to retrieve information from a database (SQL or NoSQL), we as programme
 - [Quackit](https://www.quackit.com/microsoft_access/tutorial/), MS Access Tutorial 
 - [w3schools](https://www.w3schools.com/sql/default.asp), SQL Tutorial
 - [tutorialspoint](https://www.tutorialspoint.com/mongodb/index.htm), MongoDB Tutorial
-
-#### References
-- [1] Wikipedia (https://en.wikipedia.org/wiki/Database)
-- [2] Wikipedia (https://en.wikipedia.org/wiki/Relational_database)
-- [] Wikipedia ()
