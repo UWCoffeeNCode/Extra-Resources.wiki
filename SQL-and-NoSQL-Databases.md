@@ -39,7 +39,19 @@ field | a single data structure for a single piece of data
 
 ## What is a [Non-Relational (NoSQL) Database](https://www.mongodb.com/nosql-explained)?
 
-A NoSQL database is a **non-relational** database meaning that
+A NoSQL database is a **non-relational** database meaning that the data is structured using relationships other than the tabular relations of SQL databases. As such, there are many different types of NoSQL databases. 
+
+For example, MongoDB is a beginner friendly NoSQL database that is document-based. You can think of MongoDB as a book with pages, where each page is a document and each book is a collection.
+
+### Types of NoSQL Databases:
+
+- Key-value store
+- Document store (eg. MongoDB)
+- Graph
+- Object database
+- Tabular
+
+![infographic of NoSQL Types](https://www.netsolutions.com/insights/wp-content/uploads/2014/07/5_things_you_must_consider_before_nosql1.jpg)
 
 ### NoSQL Examples:
 
