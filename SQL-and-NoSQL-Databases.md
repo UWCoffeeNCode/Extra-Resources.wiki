@@ -1,12 +1,6 @@
-# What is a Database?
+# What is a [Database](https://en.wikipedia.org/wiki/Database)?
 
-A database is an organized collection of data [[1]](https://en.wikipedia.org/wiki/Database). Databases are especially important when there are large amounts of data being collected, stored, and analyzed.
-
-### Database Examples in Real-Life:
-
-* University of Waterloo stores all student information (student ID, first name, last name, grades, etc.) in the form of a database
-* 
-* 
+A database is an organized collection of data. Collecting, storing, and analyzing very large amounts of data can be a daunting task, but is made much easier with the use of databases.
 
 ### Relational Databases vs. Non-Relational Databases
 
@@ -16,13 +10,13 @@ When the data has **many relationships**, we ideally **relational (SQL)** databa
 
 When the data has **few or no relationships**, we ideally use **non-relational (NoSQL)** databases.
 
-## What is a Relational (SQL) Database?
+## What is a [Relational (SQL) Database](https://en.wikipedia.org/wiki/Relational_database)?
 
 SQL stands for **S**tructured **Q**uery **L**anguage. An SQL database is a **relational** database meaning that data is stored in tables, records, in which relationships between tables are well defined. This means allows us to tables can retrieve data from other tables. 
 
 Think of a table as a collection of people, each person being an entry or "record" in the table. There may be one table named "Engineering Students" and another table named "UWaterloo Clubs". These are collections of people and clubs, respectively. A student part of "Engineering Students" can also relate to multiple clubs under the "UWaterloo Clubs" table. This is called a **one to many relation**. In general, there are multiple different dependencies:
 
-1. **One to One**: one record relates to another record in another table
+1. **One to One**: one record relates to only one other record in another table
 2. **One to Many**: one record relates to many records in another table
 3. **Many to Many**: many table records relate to many other table records in another table
 
@@ -34,20 +28,38 @@ record (or row) | an entry to the table; an instance of what the table is collec
 column | vertical grouping on table; indicates the fields in a given table 
 field | a single data structure for a single piece of data
 
-### MySQL Examples:
+### SQL Examples:
+- MySQL
+- SQL Server
+- Microsoft Access
+- Postgres
 
-![MS Access DB Diagram]()
+### MS Access Database Example Diagram:
+![MS Access DB Diagram](https://github.com/UWCoffeeNCode/Lessons/blob/master/W18/Week%2011/MS%20Access%20Example/student%20db.PNG)
 
-![MySQL DB Screenshot]()
-
-## What is a Non-Relational (NoSQL) Database?
+## What is a [Non-Relational (NoSQL) Database](https://www.mongodb.com/nosql-explained)?
 
 A NoSQL database is a **non-relational** database meaning that
 
 ### NoSQL Examples:
 
-## Database Terminology & Concepts [[1]](https://github.com/UWCoffeeNCode/resources/wiki/SQL-and-NoSQL-Databases/_edit#references)
-| SQL/Relational Database Term | NoSQL/MongoDB Term |
+- MongoDB
+- Cassandra
+- Elasticsearch
+- Couchbase
+
+## NoSQL & Non-Relational Database Terminology
+
+| Word | Plain English |
+| --- | --- |
+table | a set of data elements, containing columns of data fields and rows of entries
+record (or row) | an entry to the table; an instance of what the table is collecting, with necessary fields
+column | vertical grouping on table; indicates the fields in a given table 
+field | a single data structure for a single piece of data
+
+## Analogous Terminology between SQL & NoSQL [[1]](https://github.com/UWCoffeeNCode/resources/wiki/SQL-and-NoSQL-Databases/_edit#references)
+
+| SQL/Relational Database Term | NoSQL/Non-Relational DatabaseTerm |
 | --- | --- |
 database | database
 table | collection
@@ -56,7 +68,7 @@ column | field
 
 # Querying from a Database
 
-In order to retrieve information from a database (SQL or NoSQL), we as programmers need to write a **query**. A query is code that pulls desired information from a database. Although a query is often one-line of code, it is good practice to stylize a given query into multiples lines for ease of readability. To learn more about querying, please see the list below: 
+In order to retrieve information from a database (SQL or NoSQL), we as programmers need to write a **query**. A query is code that pulls desired information from a database. Although a query is often one-line of code, it is good practice to stylize a given query into multiples lines for ease of readability. To learn more about querying, please visit the below: 
 
 # Additional Database Resources
 
@@ -66,4 +78,5 @@ In order to retrieve information from a database (SQL or NoSQL), we as programme
 
 #### References
 - [1] Wikipedia (https://en.wikipedia.org/wiki/Database)
-- [1] Wikipedia (https://en.wikipedia.org/wiki/Relational_database)
+- [2] Wikipedia (https://en.wikipedia.org/wiki/Relational_database)
+- [] Wikipedia ()
