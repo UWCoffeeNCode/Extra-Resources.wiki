@@ -27,8 +27,8 @@ field | a single data structure for a single piece of data
 ![MySQL DB Screenshot]()
 
 **Showing the columns of a MySQL database**
-`
-SHOW COLUMNS FROM `` `players_two` ``;
+```
+SHOW COLUMNS FROM `players_two`;
 
 +---------------------------+-------------+------+-----+---------+-------------------+
 | Field                     | Type        | Null | Key | Default | Extra             |
@@ -41,11 +41,11 @@ SHOW COLUMNS FROM `` `players_two` ``;
 | tennis_lost_virtual       | int(11)     | NO   | MUL | NULL    | VIRTUAL GENERATED |
 | battlefield_level_virtual | int(11)     | NO   | MUL | NULL    | VIRTUAL GENERATED |
 +---------------------------+-------------+------+-----+---------+-------------------+
-`
+```
 
 **A more complex query...**
-`
-SELECT `` `id` ``, `` `names_virtual` ``, `tennis_won_virtual`, `battlefield_level_virtual`, `times_virtual` FROM `players` WHERE (`battlefield_level_virtual` > 50 AND  `tennis_won_virtual` > 50) ORDER BY `times_virtual` ASC;
+```
+SELECT `id`, `names_virtual`, `tennis_won_virtual`, `battlefield_level_virtual`, `times_virtual` FROM `players` WHERE (`battlefield_level_virtual` > 50 AND  `tennis_won_virtual` > 50) ORDER BY `times_virtual` ASC;
 
 +----+---------------+--------------------+---------------------------+---------------+
 | id | names_virtual | tennis_won_virtual | battlefield_level_virtual | times_virtual |
@@ -53,7 +53,7 @@ SELECT `` `id` ``, `` `names_virtual` ``, `tennis_won_virtual`, `battlefield_lev
 |  5 | Phil          |                130 |                        98 |             7 |
 |  6 | Henry         |                 68 |                        87 |            17 |
 +----+---------------+--------------------+---------------------------+---------------+
-`
+```
 
 ## What is NoSQL?
 
