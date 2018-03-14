@@ -14,8 +14,9 @@ Think of a table as a collection of people, each person being an entry or "recor
 
 ## SQL & Relational Database Terminology 
 | Word | Plain English |
-| table | a set of data elements, containing columns of data fields and rows of entries |
-| record | an entry to the table; an instance of what the table is collecting, with necessary fields |
+| --- | --- |
+table | a set of data elements, containing columns of data fields and rows of entries
+record | an entry to the table; an instance of what the table is collecting, with necessary fields
 
 ### SQL Examples:
 
