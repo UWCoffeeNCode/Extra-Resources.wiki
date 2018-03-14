@@ -8,7 +8,7 @@ Information stored within databases may or may not have strong relationships bet
 
 When the data has **many relationships**, we ideally use **relational (SQL)** databases.
 
-When the data has **few or no relationships**, we ideally use **non-relational (NoSQL)** databases.
+When the data has **few or no relationships**, or frequently changing relatinship, it's better to use **non-relational (NoSQL)** databases.
 
 ## What is a [Relational (SQL) Database](https://en.wikipedia.org/wiki/Relational_database)?
 
