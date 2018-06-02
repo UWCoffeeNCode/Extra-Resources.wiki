@@ -1,9 +1,8 @@
-# Installing Python
 This is a detailed guide on installing Python 3 on your computer. Additional instructions are also provided on how to
 install useful packages and tools to be used with Python.
 
-# Installing `python3`
-## On Mac OS X
+## Installing `python3`
+### On Mac OS X
 1. First, you must install the Homebrew package manager. Open a terminal and run
 
 `$ ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
@@ -18,7 +17,7 @@ the following line at the bottom of your `~/.profile` file
 Note: The python installation will also use the `pip` python package manager. We will use this to install the python utilities
 and libraries that we will need.
 
-## On Linux
+### On Linux
 Most modern linux distributions come with python preinstalled.
 1. You can check if you have Python 3 installed opening a terminla instance and running `python3 --version`. If a version
 3.x.x is returned, it means you have python3 installed.
@@ -26,7 +25,7 @@ Most modern linux distributions come with python preinstalled.
 2. If you receive an error or a message saying python3 does not exists as a command, you can install it by running
 `sudo apt-get install python3`
 
-## On Windows
+### On Windows
 1. Obtain the Windows python installer from the [python downloads page](https://www.python.org/downloads/)
 2. Navigate to where the executable was downloaded and run the installer. The file should be named something similar to `python-3.x.x.exe`
 3. To make sure of the python package manager `pip`, you will first need to ensure that python has been added to your
@@ -44,7 +43,7 @@ computer's PATH variable. To do this, do the following:
         
         NOTE: ensure the values in `[...]` in the path is substituted by the appropriate values on your system
 
-# Installing `virtualenv`
+## Installing `virtualenv`
 Virtualenv a tool to create isolated Python environments (virtual environments). This package allows us to manage
 dependencies in a sandbox on a per-project basis, thereby not polluting the system-level installation. Also, virtualenv
 allows us to conveniently report the dependency chain, selectively remove dependencies, and even delete all dependencies
