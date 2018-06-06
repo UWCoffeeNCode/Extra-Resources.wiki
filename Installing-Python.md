@@ -5,7 +5,7 @@ install useful packages and tools to be used with Python.
 ### On Mac OS X
 1. First, you must install the Homebrew package manager. Open a terminal and run
 
-`$ ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
+`ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
 
 2. Insert the Homebrew directory at the top of your **PATH** environment variable. You can do this by adding
 the following line at the bottom of your `~/.profile` file
