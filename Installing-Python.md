@@ -13,6 +13,7 @@ the following line at the bottom of your `~/.profile` file
         export PATH=/usr/local/bin:/usr/local/sbin:$PATH
 
 3. Finally, run the homebrew command to install python
+
         brew install python
 
 Note: The python installation will also use the `pip` python package manager. We will use this to install the python utilities
