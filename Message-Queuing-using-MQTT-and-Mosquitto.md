@@ -80,3 +80,4 @@ sudo apt-get install mosquitto mosquitto-clients
 * [MQTT Official Website](https://mqtt.org)
 * [Tutorial by SurvivingWithAndroid](https://www.survivingwithandroid.com/2016/10/mqtt-protocol-tutorial.html)
 * [Wikipedia article on the Publish-Subscribe pattern](https://en.wikipedia.org/wiki/Publish%E2%80%93subscribe_pattern)
+https://cdn.shopify.com/s/files/1/2203/4635/t/2/assets/charlie-harland-program-manager-working_483x.png?18249321428660579516
